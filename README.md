@@ -64,3 +64,4 @@ Set your attribute schema before the first push and never add attributes casuall
 Turbopuffer is a trademark of its respective owner. This page is an independent interview-style write-up and is not affiliated with or endorsed by the vendor. Behaviour and interface details may change between releases.
 
 <!-- m:a66998d716 -->
+
